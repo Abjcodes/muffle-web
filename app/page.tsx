@@ -63,19 +63,6 @@ export default function Home() {
       />
 
       <div className="min-h-screen bg-[#1a1a1a] text-white font-[family-name:var(--font-jakarta)]">
-        <aside
-          aria-label="Black Friday sale"
-          className="sticky top-0 z-50 border-b border-white/10 bg-[#242424] px-4 py-2.5 text-center text-sm font-semibold leading-6 text-white/80"
-        >
-          <p className="mx-auto max-w-4xl">
-            Black Friday sale — <span className="text-amber-300">50% off</span>{" "}
-            with code{" "}
-            <code className="inline-block select-all whitespace-nowrap rounded-md border border-white/15 bg-white/10 px-2 font-mono text-[0.8125rem] text-white">
-              BLACKFRIDAY26
-            </code>
-          </p>
-        </aside>
-
         <div className="max-w-4xl mx-auto px-10 md:px-20">
         {/* Nav */}
         <nav className="pt-8 mb-0">
@@ -400,11 +387,7 @@ export default function Home() {
                   <span className="text-white/70 text-sm"><span className="text-white font-semibold">1 device</span></span>
                 </div>
 
-                <div className="flex items-center gap-3 my-5">
-                  <div className="flex-1 h-px bg-white/10" />
-                  <span className="text-white/25 text-[10px] font-semibold tracking-widest uppercase">Launch offer</span>
-                  <div className="flex-1 h-px bg-white/10" />
-                </div>
+                <div className="my-5 h-px bg-white/10" />
 
                 <ul className="flex flex-col gap-3">
                   {["Unlimited updates", "Lifetime license", "macOS 14.0+"].map((f) => (
@@ -434,7 +417,6 @@ export default function Home() {
                 {/* price */}
                 <div className="mb-6">
                   <span className="text-white font-extrabold text-5xl tracking-tight">$7.99</span>
-                  <span className="text-white/50 text-2xl ml-3 line-through">$9.99</span>
                   <span className="text-white/30 text-sm ml-1">one-time</span>
                 </div>
 
@@ -459,11 +441,7 @@ export default function Home() {
                 </div>
 
                 {/* divider */}
-                <div className="flex items-center gap-3 my-5">
-                  <div className="flex-1 h-px bg-white/10" />
-                  <span className="text-white/25 text-[10px] font-semibold tracking-widest uppercase">Launch offer</span>
-                  <div className="flex-1 h-px bg-white/10" />
-                </div>
+                <div className="my-5 h-px bg-white/10" />
 
                 {/* features */}
                 <ul className="flex flex-col gap-3">
