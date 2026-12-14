@@ -545,6 +545,24 @@ export default function Home() {
             </div>
           </section>
 
+          {/* MacBase listing */}
+          <div className="mx-auto mb-8 max-w-4xl px-10 text-center md:px-20">
+            <a
+              href="https://macbase.app/apps/muffle?ref=badge"
+              target="_blank"
+              rel="noopener"
+              className="inline-block rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white/70"
+            >
+              <img
+                src="https://macbase.app/badge/featured-on-macbase-dark.svg"
+                alt="Muffle is featured on MacBase"
+                width="225"
+                height="72"
+                className="h-[72px] w-auto"
+              />
+            </a>
+          </div>
+
           {/* Social links */}
           <div className="flex justify-center gap-4 pb-6">
             <a href="https://discord.gg/Y79KZwAz" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-xl bg-white/[0.06] border border-white/[0.08] flex items-center justify-center text-white/30 hover:text-white/60 hover:bg-white/[0.1] transition-all duration-200">
